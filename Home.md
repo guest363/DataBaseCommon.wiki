@@ -1,0 +1,1 @@
+[Способы организации информации;](https://github.com/guest363/DataBaseCommon/wiki/datatypes)
